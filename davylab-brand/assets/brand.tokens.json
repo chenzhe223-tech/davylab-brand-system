@@ -1,0 +1,111 @@
+{
+  "version": "1.0.0",
+  "status": "brand direction approved; asset rollout requires verification",
+  "brand": "DAVYLAB",
+  "signature": "By DAVYLAB",
+  "tagline_zh": "把想法，做成能用的工具",
+  "tagline_en_proposed": "FROM IDEAS TO IMPACT",
+  "colors": {
+    "navy": "#101B32",
+    "gold": "#C9A465",
+    "paper": "#F7F8FA",
+    "ink": "#182235",
+    "muted": "#526176",
+    "actionBlue": "#2857C5",
+    "white": "#FFFFFF",
+    "line": "#DCE2EA",
+    "danger": "#B42318",
+    "success": "#15734C",
+    "warning": "#9A5300"
+  },
+  "products_proposed": {
+    "INKORA": {
+      "accent": "#9B692B",
+      "surface": "#FAF9F6"
+    },
+    "KNOWA": {
+      "accent": "#2857C5",
+      "surface": "#F7F8FA"
+    },
+    "Information Hub": {
+      "accent": "#2464B4",
+      "surface": "#F7F8FA"
+    },
+    "Radar Daily": {
+      "accent": "#2857C5",
+      "surface": "#F7F8FA"
+    },
+    "WorldToon": {
+      "accent": "#BE5732",
+      "surface": "#FFF8F4"
+    },
+    "DesignOS": {
+      "accent": "#6549BA",
+      "surface": "#F7F8FA"
+    },
+    "Vibe Studio": {
+      "accent": "#8056C5",
+      "surface": "#F7F8FA"
+    },
+    "ProjectOS": {
+      "accent": "#355B87",
+      "surface": "#F7F8FA"
+    },
+    "Orbit": {
+      "accent": "#2857C5",
+      "surface": "#F7F8FA"
+    },
+    "Key Pocket": {
+      "accent": "#405B94",
+      "surface": "#F7F8FA"
+    },
+    "IntentGuard": {
+      "accent": "#405B94",
+      "surface": "#F7F8FA"
+    },
+    "Academy": {
+      "accent": "#305AC3",
+      "surface": "#F7F8FA"
+    },
+    "CostQuest": {
+      "accent": "#A75D18",
+      "surface": "#F7F8FA"
+    },
+    "Link-R World": {
+      "accent": "#2869B0",
+      "surface": "#F6F9FF"
+    }
+  },
+  "spacing_px": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64
+  ],
+  "radius_px": [
+    8,
+    12,
+    16,
+    24
+  ],
+  "font_stack": "Inter, system-ui, -apple-system, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+  "social": {
+    "default_ratio": "3:4",
+    "default_px": [
+      1080,
+      1440
+    ],
+    "safe_margin_ratio": 0.05,
+    "signature_font_px_min_at_1080": 28
+  },
+  "logo": {
+    "clear_space": "at least 1/4 mark height outside visible artwork",
+    "wordmark_min_css_width": 120,
+    "mark_min_css_width": 24,
+    "favicon_px": 32
+  }
+}

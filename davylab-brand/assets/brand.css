@@ -1,0 +1,23 @@
+:root {
+  --dl-navy: #101B32;
+  --dl-gold: #C9A465;
+  --dl-paper: #F7F8FA;
+  --dl-ink: #182235;
+  --dl-muted: #526176;
+  --dl-action-blue: #2857C5;
+  --dl-white: #FFFFFF;
+  --dl-line: #DCE2EA;
+  --dl-danger: #B42318;
+  --dl-success: #15734C;
+  --dl-warning: #9A5300;
+  --dl-bg: var(--dl-paper);
+  --dl-text: var(--dl-ink);
+  --dl-action: var(--dl-action-blue);
+  --dl-accent: var(--dl-action-blue);
+  --dl-font: Inter, system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --dl-radius: 12px;
+  --dl-space: 8px;
+}
+[data-theme="dark"] { --dl-bg: var(--dl-navy); --dl-text: var(--dl-white); --dl-action: #AFC5FF; }
+.dl-endorsement { font: 600 12px/1.5 var(--dl-font); color: var(--dl-muted); letter-spacing: .02em; }
+[data-theme="dark"] .dl-endorsement { color: #DCE2EA; }
