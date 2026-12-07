@@ -1,0 +1,6 @@
+import assert from 'node:assert/strict';
+import {checkBrand} from './check.mjs';
+import {readFileSync} from 'node:fs';
+const g=JSON.parse(readFileSync(new URL('./example.json',import.meta.url),'utf8')),e='FrameOne 一镜 — By DAVYLAB';
+const cases=[['independent',g,e,'PASS'],['standard',{...g,ui_mode:'standard',endorsement:'DAVYLAB 出品'},'FrameOne 一镜 DAVYLAB 出品','PASS'],['prefix',{...g,product_name:'DAVYLAB FrameOne'},'DAVYLAB FrameOne By DAVYLAB','FAIL'],['dominance',{...g,endorsement_hierarchy:'primary'},e,'FAIL'],['existing missing plan',{...g,integration:'existing'},e,'FAIL'],['existing safe',{...g,integration:'existing',preserve_existing:true},e,'PASS'],['work',{scope:'professional'},undefined,'SKIP'],['private',{scope:'private'},undefined,'SKIP'],['employer',{scope:'employer'},undefined,'SKIP'],['no evidence',g,undefined,'NOT VERIFIED'],['missing endorsement',g,'FrameOne 一镜','FAIL'],['invalid signature',{...g,endorsement:'DAVYLAB'},e,'FAIL'],['scope',{...g,scope:'unknown'},e,'FAIL'],['explicit approval',{...g,product_name:'DAVYLAB FrameOne',explicit_prefix_approval:true},'DAVYLAB FrameOne By DAVYLAB','PASS'],['invalid manifest',null,undefined,'FAIL']];
+for(const [name,m,text,want] of cases){const r=checkBrand(m,text);assert.equal(r.status,want,name);assert.notEqual(r.visual_status,'PASS',name);}console.log(`${cases.length} rule cases passed`);

@@ -1,0 +1,118 @@
+{
+  "version": "2.0.0",
+  "description": "Known candidate products; not evidence of actual migration.",
+  "products": [
+    {
+      "name": "FrameOne 一镜",
+      "ui_mode": "unverified",
+      "endorsement": "unverified",
+      "migration_status": "NOT VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "INKORA",
+      "ui_mode": "unverified",
+      "endorsement": "unverified",
+      "migration_status": "NOT VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "KNOWA",
+      "ui_mode": "unverified",
+      "endorsement": "unverified",
+      "migration_status": "NOT VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "Information Hub",
+      "ui_mode": "unverified",
+      "endorsement": "unverified",
+      "migration_status": "NOT VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "Radar Daily",
+      "ui_mode": "unverified",
+      "endorsement": "unverified",
+      "migration_status": "NOT VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "WorldToon",
+      "ui_mode": "unverified",
+      "endorsement": "unverified",
+      "migration_status": "NOT VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "DesignOS",
+      "ui_mode": "unverified",
+      "endorsement": "unverified",
+      "migration_status": "NOT VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "Vibe Studio",
+      "ui_mode": "unverified",
+      "endorsement": "unverified",
+      "migration_status": "NOT VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "ProjectOS",
+      "ui_mode": "unverified",
+      "endorsement": "unverified",
+      "migration_status": "NOT VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "Orbit",
+      "ui_mode": "unverified",
+      "endorsement": "unverified",
+      "migration_status": "NOT VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "Key Pocket",
+      "ui_mode": "unverified",
+      "endorsement": "unverified",
+      "migration_status": "NOT VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "IntentGuard",
+      "ui_mode": "unverified",
+      "endorsement": "unverified",
+      "migration_status": "NOT VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "Academy",
+      "ui_mode": "unverified",
+      "endorsement": "unverified",
+      "migration_status": "NOT VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "CostQuest",
+      "ui_mode": "unverified",
+      "endorsement": "unverified",
+      "migration_status": "NOT VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "Link-R World",
+      "ui_mode": "unverified",
+      "endorsement": "unverified",
+      "migration_status": "NOT VERIFIED",
+      "evidence": []
+    },
+    {
+      "name": "Urban Diorama",
+      "ui_mode": "unverified",
+      "endorsement": "unverified",
+      "migration_status": "NOT VERIFIED",
+      "evidence": []
+    }
+  ]
+}

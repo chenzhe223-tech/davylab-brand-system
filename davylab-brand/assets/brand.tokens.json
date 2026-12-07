@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "status": "brand direction approved; asset rollout requires verification",
+  "version": "2.0.0",
+  "status": "V2 endorsed brand rules; existing visual assets retained; product adoption unverified",
   "brand": "DAVYLAB",
   "signature": "By DAVYLAB",
   "tagline_zh": "把想法，做成能用的工具",
@@ -107,5 +107,23 @@
     "wordmark_min_css_width": 120,
     "mark_min_css_width": 24,
     "favicon_px": 32
+  },
+  "signatures": [
+    "By DAVYLAB",
+    "DAVYLAB 出品"
+  ],
+  "ui_modes": [
+    "independent",
+    "standard"
+  ],
+  "standard_palette_optional": true,
+  "product_name_prefix_allowed_by_default": false,
+  "endorsement": {
+    "hierarchy": "secondary",
+    "logo_required": false,
+    "suggested_font_ratio": [
+      0.25,
+      0.4
+    ]
   }
 }
