@@ -57,10 +57,11 @@
     {
       "name": "DesignOS",
       "ui_mode": "unverified",
-      "endorsement": "entry verified",
-      "migration_status": "LIVE ENTRY",
+      "endorsement": "existing attribution live, new link not verified",
+      "migration_status": "SOURCE ONLY",
       "evidence": [
-        "https://github.com/chenzhe223-tech/davylab-designos/blob/2b4e0c441daa1dbfa07456515e0530f74539ae18/index.html"
+        "https://github.com/chenzhe223-tech/davylab-designos/blob/2b4e0c441daa1dbfa07456515e0530f74539ae18/index.html",
+        "https://github.com/chenzhe223-tech/davylab-designos/blob/eb693cacf0bc3fa80b0c87224193b468d9cdf4a5/studio/index.html"
       ],
       "section": "创造"
     },
@@ -153,7 +154,8 @@
       "name": "DAVYLAB Portal",
       "migration_status": "LIVE ENTRY",
       "evidence": [
-        "https://github.com/chenzhe223-tech/chenzhe223-tech.github.io/blob/f42bf98b80bf0276d847ea9b04b3039db57a9eec/studio/index.html"
+        "https://github.com/chenzhe223-tech/chenzhe223-tech.github.io/blob/f42bf98b80bf0276d847ea9b04b3039db57a9eec/studio/index.html",
+        "https://github.com/chenzhe223-tech/chenzhe223-tech.github.io/blob/ebae3078acc8e11dd263e2833f7156888666b1f1/studio/index.html"
       ],
       "section": "创造",
       "endorsement": "entry verified"
