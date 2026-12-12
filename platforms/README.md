@@ -1,4 +1,4 @@
-# AI 平台接入 V2.0
+# AI 平台接入 V3.0
 用本目录 GLOBAL-INSTRUCTIONS.md 替换原 DAVYLAB 品牌协议段落，保留 IntentGuard 等原指令，不叠加旧版。
 - ChatGPT：CHATGPT-INSTRUCTIONS.txt，自定义指令及相关项目级指令。
 - Codex：AGENTS.md，合并进全局或项目规则。

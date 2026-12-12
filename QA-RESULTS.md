@@ -1,8 +1,6 @@
-# V2.0 verification
-- PASS — Node v22.16.0: 15 rule cases; CLI example produces declaration/text PASS and visual NOT VERIFIED.
-- PASS — Five platform instructions byte-identical; token JSON version 2.0.0; registry marks all actual migrations NOT VERIFIED.
-- PASS — All 12 SVG/PNG assets byte-identical to v0.9 package; SVG parses, PNG decodes. Primary logo and icon Git blob hashes match previously fetched main.
-- PASS — Chromium embedded DOM render with original SVG embedded as data URI: 1440, 375, 320 px; no horizontal overflow; local link targets exist; all three copy controls return success or selection fallback. Desktop screenshot visually inspected.
-- NOT VERIFIED — Direct file:// and localhost navigation denied by environment policy; actual hosted clipboard permission and GitHub Pages deployment not tested. Embedded preview is not proof of online availability.
-- BLOCKED — GitHub create-tree and contents update both returned 403 Resource not accessible by integration. No successful V2.0 remote commit.
-- NOT VERIFIED — AI platform installation, actual product migration, trademark search, external independent review.
+# V3.0 · 2026-12-12
+- 15 项规则用例通过。本地独占编号递增和重复 PNG 拒绝已测。
+- Chromium 在 390、1280 宽度检查主站首页与手记，页面无水平溢出。四张 PNG 分别为 1080×1440。系统字体不同可能导致设备间字形变化。
+- 1920×1080 / 30 fps H.264 + AAC，片头、转场、片尾时长已核对。音效另存 WAV。
+- 产品状态与提交证据见 registry/products.json。LIVE ENTRY 仅代表网页读到入口，不代表所有业务功能测试完成。SOURCE ONLY 表示仅提交源码。GUIDE ONLY 表示创作规范。
+- 未进行真实读者盲测、商标查重或所有第三方 AI 账户全局安装。Radar 自动再生成后仍需核查是否保留页脚。

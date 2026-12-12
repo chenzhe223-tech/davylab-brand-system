@@ -1,10 +1,10 @@
 :root {
-  --dl-navy: #101B32;
+  --dl-navy: #0B1426;
   --dl-gold: #C9A465;
-  --dl-paper: #F7F8FA;
-  --dl-ink: #182235;
+  --dl-paper: #F5F7FA;
+  --dl-ink: #14171D;
   --dl-muted: #526176;
-  --dl-action-blue: #2857C5;
+  --dl-action-blue: #245BFF;
   --dl-white: #FFFFFF;
   --dl-line: #DCE2EA;
   --dl-danger: #B42318;
@@ -21,3 +21,5 @@
 [data-theme="dark"] { --dl-bg: var(--dl-navy); --dl-text: var(--dl-white); --dl-action: #AFC5FF; }
 .dl-endorsement { font: 600 12px/1.5 var(--dl-font); color: var(--dl-muted); letter-spacing: .02em; }
 [data-theme="dark"] .dl-endorsement { color: #DCE2EA; }
+
+:root{--dl-signal:#FF593D;--dl-motion-in:800ms;--dl-motion-out:1400ms}

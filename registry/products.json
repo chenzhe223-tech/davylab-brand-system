@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
+  "version": "3.0.0",
   "description": "Known candidate products; not evidence of actual migration.",
   "products": [
     {
@@ -7,112 +7,156 @@
       "ui_mode": "unverified",
       "endorsement": "unverified",
       "migration_status": "NOT VERIFIED",
-      "evidence": []
+      "evidence": [],
+      "section": "创造"
     },
     {
       "name": "INKORA",
       "ui_mode": "unverified",
       "endorsement": "unverified",
       "migration_status": "NOT VERIFIED",
-      "evidence": []
+      "evidence": [],
+      "section": "创造"
     },
     {
       "name": "KNOWA",
       "ui_mode": "unverified",
       "endorsement": "unverified",
       "migration_status": "NOT VERIFIED",
-      "evidence": []
+      "evidence": [],
+      "section": "理解"
     },
     {
       "name": "Information Hub",
       "ui_mode": "unverified",
       "endorsement": "unverified",
       "migration_status": "NOT VERIFIED",
-      "evidence": []
+      "evidence": [],
+      "section": "观察"
     },
     {
       "name": "Radar Daily",
       "ui_mode": "unverified",
-      "endorsement": "unverified",
-      "migration_status": "NOT VERIFIED",
-      "evidence": []
+      "endorsement": "entry verified",
+      "migration_status": "LIVE ENTRY",
+      "evidence": [
+        "https://github.com/chenzhe223-tech/chenzhe223-tech.github.io/blob/f42bf98b80bf0276d847ea9b04b3039db57a9eec/radar/daily/index.html"
+      ],
+      "section": "观察"
     },
     {
       "name": "WorldToon",
       "ui_mode": "unverified",
       "endorsement": "unverified",
-      "migration_status": "NOT VERIFIED",
-      "evidence": []
+      "migration_status": "GUIDE ONLY",
+      "evidence": [
+        "https://github.com/chenzhe223-tech/worldtoon/blob/e229a46ac2600e573f09ce0276c4eb1b327c308d/docs/PLATFORM_ARCHITECTURE.md"
+      ],
+      "section": "理解"
     },
     {
       "name": "DesignOS",
       "ui_mode": "unverified",
-      "endorsement": "unverified",
-      "migration_status": "NOT VERIFIED",
-      "evidence": []
+      "endorsement": "entry verified",
+      "migration_status": "LIVE ENTRY",
+      "evidence": [
+        "https://github.com/chenzhe223-tech/davylab-designos/blob/2b4e0c441daa1dbfa07456515e0530f74539ae18/index.html"
+      ],
+      "section": "创造"
     },
     {
       "name": "Vibe Studio",
       "ui_mode": "unverified",
       "endorsement": "unverified",
       "migration_status": "NOT VERIFIED",
-      "evidence": []
+      "evidence": [],
+      "section": "创造"
     },
     {
       "name": "ProjectOS",
       "ui_mode": "unverified",
       "endorsement": "unverified",
-      "migration_status": "NOT VERIFIED",
-      "evidence": []
+      "migration_status": "SOURCE ONLY",
+      "evidence": [
+        "https://github.com/chenzhe223-tech/davylab-projectos/blob/c625abc563df6cd7775755c05836eccf824c385c/frontend/index.html"
+      ],
+      "section": "创造"
     },
     {
       "name": "Orbit",
       "ui_mode": "unverified",
       "endorsement": "unverified",
       "migration_status": "NOT VERIFIED",
-      "evidence": []
+      "evidence": [],
+      "section": "创造"
     },
     {
       "name": "Key Pocket",
       "ui_mode": "unverified",
       "endorsement": "unverified",
       "migration_status": "NOT VERIFIED",
-      "evidence": []
+      "evidence": [],
+      "section": "创造"
     },
     {
       "name": "IntentGuard",
       "ui_mode": "unverified",
       "endorsement": "unverified",
       "migration_status": "NOT VERIFIED",
-      "evidence": []
+      "evidence": [],
+      "section": "创造"
     },
     {
       "name": "Academy",
       "ui_mode": "unverified",
       "endorsement": "unverified",
       "migration_status": "NOT VERIFIED",
-      "evidence": []
+      "evidence": [],
+      "section": "理解"
     },
     {
       "name": "CostQuest",
       "ui_mode": "unverified",
       "endorsement": "unverified",
       "migration_status": "NOT VERIFIED",
-      "evidence": []
+      "evidence": [],
+      "section": "理解"
     },
     {
       "name": "Link-R World",
       "ui_mode": "unverified",
       "endorsement": "unverified",
-      "migration_status": "NOT VERIFIED",
-      "evidence": []
+      "migration_status": "SOURCE ONLY",
+      "evidence": [
+        "https://github.com/chenzhe223-tech/linkr-world/blob/ab059a16d79d9a72b8fdedff0dd1954c36bcd081/src/components/Landing.tsx"
+      ],
+      "section": "探索"
     },
     {
       "name": "Urban Diorama",
       "ui_mode": "unverified",
       "endorsement": "unverified",
       "migration_status": "NOT VERIFIED",
-      "evidence": []
+      "evidence": [],
+      "section": "探索"
+    },
+    {
+      "name": "Motion Lab",
+      "migration_status": "LIVE ENTRY",
+      "evidence": [
+        "https://github.com/chenzhe223-tech/chenzhe223-tech.github.io/blob/f42bf98b80bf0276d847ea9b04b3039db57a9eec/motion-lab/index.html"
+      ],
+      "section": "创造",
+      "endorsement": "entry verified"
+    },
+    {
+      "name": "DAVYLAB Portal",
+      "migration_status": "LIVE ENTRY",
+      "evidence": [
+        "https://github.com/chenzhe223-tech/chenzhe223-tech.github.io/blob/f42bf98b80bf0276d847ea9b04b3039db57a9eec/studio/index.html"
+      ],
+      "section": "创造",
+      "endorsement": "entry verified"
     }
   ]
 }
