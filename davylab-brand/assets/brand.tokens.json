@@ -10,7 +10,6 @@
   ],
   "tagline_zh": "把想法，做成能用的工具",
   "identity_description": "融合 AI、视觉设计与独立开发的个人创作品牌。理性洞察世界，以设计呈现知识。把想法，做成能用的工具。",
-  "positioning": "看懂世界，创造可能。",
   "source": "../../BRAND-CURRENT.json",
   "ui_modes": [
     "independent",
@@ -104,7 +103,8 @@
         "avatar": "archival-v3/png/davylab-avatar-obsidian-1024.png",
         "endorsement_light": "archival-v3/png/davylab-stamp-light.png",
         "endorsement_dark": "archival-v3/png/davylab-stamp-dark.png"
-      }
+      },
+      "description": "融合 AI、视觉设计与独立开发的个人创作品牌。理性洞察世界，以设计呈现知识。"
     },
     "B": {
       "version": "4.1",
@@ -146,7 +146,8 @@
         "avatar": "personal-v4.1/01-Logo/Avatar.png",
         "endorsement_light": "personal-v4.1/03-Endorsement/By-DAVYLAB.png",
         "endorsement_dark": "personal-v4.1/03-Endorsement/By-DAVYLAB-White.png"
-      }
+      },
+      "editorial_statement": "把一个问题追到底。透过窗，观察世界。推开门，动手创造。"
     }
   }
 }
