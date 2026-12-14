@@ -1,15 +1,15 @@
 {
   "version": "3.0.0",
-  "status": "V3 editorial identity, original formal DL assets retained",
+  "status": "V3.0 Archival Monograph Lab is the current personal master identity; historical DL and editorial assets retained",
   "brand": "DAVYLAB",
   "signature": "By DAVYLAB",
   "tagline_zh": "把想法，做成能用的工具",
   "tagline_en_proposed": "Understand More. Create Better.",
   "colors": {
-    "navy": "#0B1426",
-    "gold": "#C9A465",
-    "paper": "#F5F7FA",
-    "ink": "#14171D",
+    "navy": "#0D1321",
+    "gold": "#BFA065",
+    "paper": "#F6F4EE",
+    "ink": "#0D1321",
     "muted": "#526176",
     "actionBlue": "#245BFF",
     "white": "#FFFFFF",
@@ -17,7 +17,12 @@
     "danger": "#B42318",
     "success": "#15734C",
     "warning": "#9A5300",
-    "signal": "#FF593D"
+    "signal": "#D83A2E",
+    "obsidian": "#0D1321",
+    "archival": "#F6F4EE",
+    "brass": "#BFA065",
+    "deepBrass": "#987C46",
+    "vermilion": "#D83A2E"
   },
   "products_proposed": {
     "INKORA": {
@@ -132,5 +137,57 @@
     800,
     400,
     1400
-  ]
+  ],
+  "identity_revision": "archival-monograph-lab",
+  "identity_description": "融合 AI、视觉设计与独立开发的个人创作品牌。理性洞察世界，以设计呈现知识。把想法，做成能用的工具。",
+  "legacy_colors": {
+    "navy": "#0B1426",
+    "gold": "#C9A465",
+    "paper": "#F5F7FA",
+    "ink": "#14171D",
+    "muted": "#526176",
+    "actionBlue": "#245BFF",
+    "white": "#FFFFFF",
+    "line": "#DCE2EA",
+    "danger": "#B42318",
+    "success": "#15734C",
+    "warning": "#9A5300",
+    "signal": "#FF593D"
+  },
+  "typography": {
+    "wordmark": {
+      "family": "Cinzel",
+      "weight": 700,
+      "letter_spacing_em": [
+        0.1,
+        0.12
+      ]
+    },
+    "editorial_zh": {
+      "family": [
+        "Noto Serif CJK SC",
+        "Source Han Serif SC",
+        "Songti SC"
+      ],
+      "weight": 700
+    },
+    "metadata": {
+      "family": "Inter",
+      "weight": 600,
+      "uppercase": true,
+      "letter_spacing_em": [
+        0.12,
+        0.15
+      ]
+    }
+  },
+  "master_assets": {
+    "root": "archival-v3",
+    "svg": "archival-v3/svg",
+    "png_expected": "archival-v3/png",
+    "png_status": "pending binary synchronization; check actual files",
+    "logo_light": "archival-v3/svg/davylab-portal-d-light.svg",
+    "logo_dark": "archival-v3/svg/davylab-portal-d-dark.svg",
+    "masthead": "archival-v3/svg/davylab-editorial-masthead-v3.svg"
+  }
 }

@@ -1,0 +1,24 @@
+:root {
+  --dl-obsidian: #0D1321;
+  --dl-archival: #F6F4EE;
+  --dl-brass: #BFA065;
+  --dl-deep-brass: #987C46;
+  --dl-vermilion: #D83A2E;
+}
+
+.dl-endorsement {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font: 600 12px/1.4 "Inter", system-ui, sans-serif;
+  letter-spacing: 0.08em;
+  color: #526176;
+}
+.dl-endorsement::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--dl-vermilion);
+}
+[data-theme="dark"] .dl-endorsement { color: #F6F4EE; }

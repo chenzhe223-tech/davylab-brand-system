@@ -1,0 +1,7 @@
+a7ba7ad720e6ab1b7986abeb256f59d8b07064276851e9dd774cb5c6e2d53a66  png/davylab-avatar-archival-1024.png
+37236fa81489f0be727d8321ad462040087648bf5a0ac7f07ff0c5944337d9f0  png/davylab-avatar-obsidian-1024.png
+5aad3b6182c101e1f73a1b94f4c9f07378d2b5ccd88c82675b78cd023c7ec6a7  png/davylab-editorial-masthead-v3.png
+6214606f697a35ccbcd1a271cc1e90e5c64eb3d0545391229784f97084917b5f  png/davylab-portal-d-dark-1024.png
+0a0b1042a31ded08bdbafdfa035c1e5aebd6623ec2a76e3919848fd18058dd6c  png/davylab-portal-d-light-1024.png
+4552cbc2102a80426c7b0b6f3b8b16de991558cb5f0e118c23f581eb15c4a48c  png/davylab-stamp-dark.png
+a4921e7cf6d9a930e43c004d93cab26c34f96121595e52316b7ddb60c7093918  png/davylab-stamp-light.png

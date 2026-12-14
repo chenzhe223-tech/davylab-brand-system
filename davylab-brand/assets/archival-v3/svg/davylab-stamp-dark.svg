@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" width="1200" height="520">
+  <rect x="14" y="14" width="572" height="232" rx="16" fill="none" stroke="#F6F4EE" stroke-width="4.5"/>
+  <rect x="26" y="26" width="548" height="208" rx="10" fill="none" stroke="#BFA065" stroke-width="1.8"/>
+  <text x="300" y="100" text-anchor="middle" font-family="'Noto Serif CJK SC','Songti SC','SimSun',serif" font-weight="700" font-size="44" letter-spacing="4" fill="#F6F4EE">DAVYLAB 出品</text>
+  <text x="282" y="158" text-anchor="middle" font-family="'Cinzel','Georgia',serif" font-weight="700" font-size="34" letter-spacing="5" fill="#F6F4EE">BY DAVYLAB</text>
+  <circle cx="448" cy="146" r="8.5" fill="#D83A2E"/>
+  <line x1="72" y1="184" x2="528" y2="184" stroke="#BFA065" stroke-width="1.5"/>
+  <text x="300" y="214" text-anchor="middle" font-family="'Inter',sans-serif" font-weight="600" font-size="16" letter-spacing="3.5" fill="#BFA065">COLLECTIBLE EDITION // VOL.26</text>
+</svg>
