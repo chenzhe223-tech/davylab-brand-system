@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "status": "V3.0 Archival Monograph Lab is the current personal master identity; historical DL and editorial assets retained",
+  "status": "A/B parallel identity; compatibility colors are A, not universal defaults",
   "brand": "DAVYLAB",
   "signature": "By DAVYLAB",
   "tagline_zh": "把想法，做成能用的工具",
@@ -138,7 +138,7 @@
     400,
     1400
   ],
-  "identity_revision": "archival-monograph-lab",
+  "identity_revision": "A/B",
   "identity_description": "融合 AI、视觉设计与独立开发的个人创作品牌。理性洞察世界，以设计呈现知识。把想法，做成能用的工具。",
   "legacy_colors": {
     "navy": "#0B1426",
@@ -188,6 +188,49 @@
     "png_status": "seven original PNG files SHA-256 checked; see PNG-SHA256SUMS.txt",
     "logo_light": "archival-v3/svg/davylab-portal-d-light.svg",
     "logo_dark": "archival-v3/svg/davylab-portal-d-dark.svg",
-    "masthead": "archival-v3/svg/davylab-editorial-masthead-v3.svg"
+    "masthead": "archival-v3/svg/davylab-editorial-masthead-v3.svg",
+    "compatibility_plan": "A"
+  },
+  "plans": {
+    "A": {
+      "version": "3.0",
+      "root": "archival-v3",
+      "scope": [
+        "AI exploration",
+        "AI creation",
+        "AI practice",
+        "application development",
+        "open source"
+      ],
+      "colors": {
+        "ink": "#0D1321",
+        "paper": "#F6F4EE",
+        "brass": "#BFA065",
+        "deepBrass": "#987C46",
+        "signal": "#D83A2E"
+      }
+    },
+    "B": {
+      "version": "4.1",
+      "root": "personal-v4.1",
+      "scope": [
+        "world finance",
+        "real-time information",
+        "news observation",
+        "trade",
+        "business",
+        "society",
+        "general knowledge",
+        "travel",
+        "public reflections",
+        "journals"
+      ],
+      "colors": {
+        "ink": "#0D1321",
+        "ultramarine": "#3058DA",
+        "sunlight": "#FFBC36",
+        "paleBlue": "#DEE8FF"
+      }
+    }
   }
 }
