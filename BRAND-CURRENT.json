@@ -20,7 +20,42 @@
       "guide": "davylab-brand/assets/archival-v3/README.md",
       "original_spec": "davylab-brand/assets/archival-v3/BRAND-V3-TOKENS.md",
       "scope": "AI 探索、学习、创造、实践、工作流、个人应用开发及开源工具",
-      "original_files": 15
+      "original_files": 15,
+      "video_assets": {
+        "directory": "davylab-brand/assets/archival-v3/video/",
+        "selection": "Use only the selected A/B plan. Match intro/outro and aspect ratio to the deliverable; use film only as a standalone promotional asset. Do not mix schemes or automatically reuse retired motion assets. Check playback and visual identity before production use.",
+        "verification": "Remote Git tree, blob SHA and nonzero size verified; role/aspect/duration labels are inferred from filenames, not media inspection.",
+        "files": [
+          {
+            "path": "davylab-brand/assets/archival-v3/video/davylab-intro-16x9.mp4",
+            "role": "intro",
+            "declared_aspect": "16:9",
+            "bytes": 151192,
+            "git_blob_sha1": "d12fecbf2844f9c9fa4966eed16862aa6d60652e"
+          },
+          {
+            "path": "davylab-brand/assets/archival-v3/video/davylab-intro-9x16.mp4",
+            "role": "intro",
+            "declared_aspect": "9:16",
+            "bytes": 148411,
+            "git_blob_sha1": "5d58913a8c95f37b62aa7f377b4d4d2085357463"
+          },
+          {
+            "path": "davylab-brand/assets/archival-v3/video/davylab-outro-16x9.mp4",
+            "role": "outro",
+            "declared_aspect": "16:9",
+            "bytes": 189530,
+            "git_blob_sha1": "4c27b94caa9f76d80c98ede75859536447bb5d12"
+          },
+          {
+            "path": "davylab-brand/assets/archival-v3/video/davylab-outro-9x16.mp4",
+            "role": "outro",
+            "declared_aspect": "9:16",
+            "bytes": 191230,
+            "git_blob_sha1": "d7be6f1a6faa13212b36ca6128a47c9c93d20325"
+          }
+        ]
+      }
     },
     "B": {
       "asset_version": "4.1",
@@ -29,7 +64,49 @@
       "guide": "davylab-brand/assets/personal-v4.1/README.md",
       "original_spec": "davylab-brand/assets/personal-v4.1/00-Guide.txt",
       "scope": "全球金融、实时资讯、新闻观察、贸易、商业趋势、世间百态、通识科普、旅行、公开个人感想及手记",
-      "original_files": 31
+      "original_files": 31,
+      "video_assets": {
+        "directory": "davylab-brand/assets/personal-v4.1/video/",
+        "selection": "Use only the selected A/B plan. Match intro/outro and aspect ratio to the deliverable; use film only as a standalone promotional asset. Do not mix schemes or automatically reuse retired motion assets. Check playback and visual identity before production use.",
+        "verification": "Remote Git tree, blob SHA and nonzero size verified; role/aspect/duration labels are inferred from filenames, not media inspection.",
+        "files": [
+          {
+            "path": "davylab-brand/assets/personal-v4.1/video/DAVYLAB-Film-30s.mp4",
+            "role": "brand-film",
+            "declared_duration_seconds": 30,
+            "bytes": 25485706,
+            "git_blob_sha1": "2d346f872ab564fc49f61728a5deacd018b31f9d"
+          },
+          {
+            "path": "davylab-brand/assets/personal-v4.1/video/DAVYLAB-Intro-16x9.mp4",
+            "role": "intro",
+            "declared_aspect": "16:9",
+            "bytes": 1984591,
+            "git_blob_sha1": "b1efa578e4b3de235712a6afa972e6a3a9bdf8f0"
+          },
+          {
+            "path": "davylab-brand/assets/personal-v4.1/video/DAVYLAB-Intro-9x16.mp4",
+            "role": "intro",
+            "declared_aspect": "9:16",
+            "bytes": 1932525,
+            "git_blob_sha1": "7cb4f6061a5557bf55981590c5c70a3a8ad564c7"
+          },
+          {
+            "path": "davylab-brand/assets/personal-v4.1/video/DAVYLAB-Outro-16x9.mp4",
+            "role": "outro",
+            "declared_aspect": "16:9",
+            "bytes": 3600229,
+            "git_blob_sha1": "0eb53ef3b6e2d89044baf97818db5368c3240547"
+          },
+          {
+            "path": "davylab-brand/assets/personal-v4.1/video/DAVYLAB-Outro-9x16.mp4",
+            "role": "outro",
+            "declared_aspect": "9:16",
+            "bytes": 3631216,
+            "git_blob_sha1": "5ea07f767f7b3d2910b541476c75cb0875f26c34"
+          }
+        ]
+      }
     }
   },
   "read_policy": {
