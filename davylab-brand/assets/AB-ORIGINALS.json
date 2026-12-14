@@ -1,0 +1,416 @@
+[
+  {
+    "plan": "A",
+    "archive": "davylab-brand-v3-kit.zip",
+    "source": "BRAND-V3-TOKENS.md",
+    "target": "davylab-brand/assets/archival-v3/BRAND-V3-TOKENS.md",
+    "sha256": "8c6b49e3f332e7716cbe7beb3442b3aece652330f028c19c866e3f85d0db85df",
+    "git_sha1": "ba6bddb7b36393000f05f4dc74c12554d31381e6",
+    "size": 2682
+  },
+  {
+    "plan": "A",
+    "archive": "davylab-brand-v3-kit.zip",
+    "source": "png/davylab-avatar-archival-1024.png",
+    "target": "davylab-brand/assets/archival-v3/png/davylab-avatar-archival-1024.png",
+    "sha256": "a7ba7ad720e6ab1b7986abeb256f59d8b07064276851e9dd774cb5c6e2d53a66",
+    "git_sha1": "4d05f9f90ce85a58bc52b793b75594e8f33a8638",
+    "size": 30300
+  },
+  {
+    "plan": "A",
+    "archive": "davylab-brand-v3-kit.zip",
+    "source": "png/davylab-avatar-obsidian-1024.png",
+    "target": "davylab-brand/assets/archival-v3/png/davylab-avatar-obsidian-1024.png",
+    "sha256": "37236fa81489f0be727d8321ad462040087648bf5a0ac7f07ff0c5944337d9f0",
+    "git_sha1": "58faed32fd2c48b5f65ee50531515a6555c92e6c",
+    "size": 29515
+  },
+  {
+    "plan": "A",
+    "archive": "davylab-brand-v3-kit.zip",
+    "source": "png/davylab-editorial-masthead-v3.png",
+    "target": "davylab-brand/assets/archival-v3/png/davylab-editorial-masthead-v3.png",
+    "sha256": "5aad3b6182c101e1f73a1b94f4c9f07378d2b5ccd88c82675b78cd023c7ec6a7",
+    "git_sha1": "6539b6dfdb584c79af39caaa27ae9bdd5b693425",
+    "size": 95789
+  },
+  {
+    "plan": "A",
+    "archive": "davylab-brand-v3-kit.zip",
+    "source": "png/davylab-portal-d-dark-1024.png",
+    "target": "davylab-brand/assets/archival-v3/png/davylab-portal-d-dark-1024.png",
+    "sha256": "6214606f697a35ccbcd1a271cc1e90e5c64eb3d0545391229784f97084917b5f",
+    "git_sha1": "0b47de182bdb6ed6196bdfb2eaded357d28981f3",
+    "size": 35288
+  },
+  {
+    "plan": "A",
+    "archive": "davylab-brand-v3-kit.zip",
+    "source": "png/davylab-portal-d-light-1024.png",
+    "target": "davylab-brand/assets/archival-v3/png/davylab-portal-d-light-1024.png",
+    "sha256": "0a0b1042a31ded08bdbafdfa035c1e5aebd6623ec2a76e3919848fd18058dd6c",
+    "git_sha1": "50b5dee6c9ebe75344bc1cc26011950f423f40b5",
+    "size": 33642
+  },
+  {
+    "plan": "A",
+    "archive": "davylab-brand-v3-kit.zip",
+    "source": "png/davylab-stamp-dark.png",
+    "target": "davylab-brand/assets/archival-v3/png/davylab-stamp-dark.png",
+    "sha256": "4552cbc2102a80426c7b0b6f3b8b16de991558cb5f0e118c23f581eb15c4a48c",
+    "git_sha1": "3dd0df1a97c8e266f99837bd935647b545f19456",
+    "size": 75220
+  },
+  {
+    "plan": "A",
+    "archive": "davylab-brand-v3-kit.zip",
+    "source": "png/davylab-stamp-light.png",
+    "target": "davylab-brand/assets/archival-v3/png/davylab-stamp-light.png",
+    "sha256": "a4921e7cf6d9a930e43c004d93cab26c34f96121595e52316b7ddb60c7093918",
+    "git_sha1": "fdc11c08840a5e286bb4d232ffbe8a35dfc7edda",
+    "size": 65735
+  },
+  {
+    "plan": "A",
+    "archive": "davylab-brand-v3-kit.zip",
+    "source": "svg/davylab-avatar-archival.svg",
+    "target": "davylab-brand/assets/archival-v3/svg/davylab-avatar-archival.svg",
+    "sha256": "a92bfecfa81a721bf687c83367e3f94d0a627335eacd29be5d9fda35b08a5b23",
+    "git_sha1": "69f11b0357c5f8242b43baa4b6c9b226d0460fe9",
+    "size": 513
+  },
+  {
+    "plan": "A",
+    "archive": "davylab-brand-v3-kit.zip",
+    "source": "svg/davylab-avatar-obsidian.svg",
+    "target": "davylab-brand/assets/archival-v3/svg/davylab-avatar-obsidian.svg",
+    "sha256": "143389ce73de0274e71ef1d115e61eb6163bbdfcc4f163b8ccae270693d2aad1",
+    "git_sha1": "14a30182841f330d7a23022096aac7ffb7cdfed6",
+    "size": 513
+  },
+  {
+    "plan": "A",
+    "archive": "davylab-brand-v3-kit.zip",
+    "source": "svg/davylab-editorial-masthead-v3.svg",
+    "target": "davylab-brand/assets/archival-v3/svg/davylab-editorial-masthead-v3.svg",
+    "sha256": "2c74f6005f4e679eabc19e93ccc171afd40133ccb0091ec4ad1504118c518d9d",
+    "git_sha1": "6677108b875da43e0520b5bb45cb6e384e6904ac",
+    "size": 1503
+  },
+  {
+    "plan": "A",
+    "archive": "davylab-brand-v3-kit.zip",
+    "source": "svg/davylab-portal-d-dark.svg",
+    "target": "davylab-brand/assets/archival-v3/svg/davylab-portal-d-dark.svg",
+    "sha256": "0971607a36704cbed80baa73c05453b6e31ce254744dc081341eaec40914801d",
+    "git_sha1": "ed3ec99ccb00bc2fd1db34a13681668454ca297d",
+    "size": 463
+  },
+  {
+    "plan": "A",
+    "archive": "davylab-brand-v3-kit.zip",
+    "source": "svg/davylab-portal-d-light.svg",
+    "target": "davylab-brand/assets/archival-v3/svg/davylab-portal-d-light.svg",
+    "sha256": "6abab424b473f89109670273baa73e028d63efd779a7d55f7196b7882e18cc1b",
+    "git_sha1": "bf7ee8ad32d1f7dbf648597e4f5986390a86486d",
+    "size": 463
+  },
+  {
+    "plan": "A",
+    "archive": "davylab-brand-v3-kit.zip",
+    "source": "svg/davylab-stamp-dark.svg",
+    "target": "davylab-brand/assets/archival-v3/svg/davylab-stamp-dark.svg",
+    "sha256": "148dcc47f7e538bddba8d598782c28a7ef7f742658a943158bbdc2a634af1983",
+    "git_sha1": "80a90fbb3f7e909f5fdc1c160069d8830de9074c",
+    "size": 988
+  },
+  {
+    "plan": "A",
+    "archive": "davylab-brand-v3-kit.zip",
+    "source": "svg/davylab-stamp-light.svg",
+    "target": "davylab-brand/assets/archival-v3/svg/davylab-stamp-light.svg",
+    "sha256": "8557b808f723255b9720658b349285c945cff20b2ff554d874a5ce2625d4c707",
+    "git_sha1": "ff5ac1a5fb29075d7e411e7037c83528e4c345d5",
+    "size": 988
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "00-Guide.txt",
+    "target": "davylab-brand/assets/personal-v4.1/00-Guide.txt",
+    "sha256": "965ddaca47091e8a628ae9a0bbcd540430dcc16c83d8cfb8d35c97e760c808b8",
+    "git_sha1": "254dcc78c5907be3b9535632457c7f2028b238df",
+    "size": 5678
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "DAVYLAB-Studio-V4.1.html",
+    "target": "davylab-brand/assets/personal-v4.1/DAVYLAB-Studio-V4.1.html",
+    "sha256": "7e56debe3e127318bc07fb30c24d542cef9cc8c5cdad855d28494559b7aeb76c",
+    "git_sha1": "d625dbe03fc5bde3048e4ab4be8dfa780245998a",
+    "size": 207963
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "01-Logo/Mark.png",
+    "target": "davylab-brand/assets/personal-v4.1/01-Logo/Mark.png",
+    "sha256": "dfa2b1a73aff8cb40ddd93366fe0feaffdb8ff073a667d3959489d14caf8cbc3",
+    "git_sha1": "5f6d277e4994618824ff452ce871ba5d677ada47",
+    "size": 37389
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "01-Logo/Mark.svg",
+    "target": "davylab-brand/assets/personal-v4.1/01-Logo/Mark.svg",
+    "sha256": "66e5b3b2af04ef1cd0ddf34811b10a0acea9977a4f2bf7f672b13aa1d23e5e84",
+    "git_sha1": "da2348bc150ad020bacc84e6735984f668286ad6",
+    "size": 368
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "01-Logo/Mark-White.png",
+    "target": "davylab-brand/assets/personal-v4.1/01-Logo/Mark-White.png",
+    "sha256": "5b0322983f8726515397fc11038b9b79136f5573dcd5dc8f80ced33772e8f0fe",
+    "git_sha1": "ef22086729f767870e97ad5eacfd78d43bbe38f7",
+    "size": 31541
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "01-Logo/Mark-White.svg",
+    "target": "davylab-brand/assets/personal-v4.1/01-Logo/Mark-White.svg",
+    "sha256": "454a81d493fd523646f7dead890a180878926e8857ead5ee46da9207a479e158",
+    "git_sha1": "1844a583fc863aa02653e4ca5d37f46287ab6154",
+    "size": 368
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "01-Logo/Mark-Mono.png",
+    "target": "davylab-brand/assets/personal-v4.1/01-Logo/Mark-Mono.png",
+    "sha256": "25767ea83d2b0e95b1b00f75e51001551c8eb417e56e1375b62bd74ee150577d",
+    "git_sha1": "d978be2abb5e1b5bb318c9b05b7191355aee5cd7",
+    "size": 24943
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "01-Logo/Mark-Mono.svg",
+    "target": "davylab-brand/assets/personal-v4.1/01-Logo/Mark-Mono.svg",
+    "sha256": "628d6eab692851b41b4dbb7ab859e0f89c782f9957ef0f042a067af32dcddad3",
+    "git_sha1": "a1edc6cf99f21a8cbf73060198b04ada0e2c834c",
+    "size": 229
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "01-Logo/Avatar.png",
+    "target": "davylab-brand/assets/personal-v4.1/01-Logo/Avatar.png",
+    "sha256": "ffa5c0dbbfed84e952df92f155cd15755805d07c980d8128611a9a8babb1f795",
+    "git_sha1": "0e8d7d7fcbad5f07c32fc39f0805d2ac99d9d280",
+    "size": 21730
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "01-Logo/Avatar.svg",
+    "target": "davylab-brand/assets/personal-v4.1/01-Logo/Avatar.svg",
+    "sha256": "aaaf43d53355026006cd7424f7f8334745b4eca0d7b138a24299c206c976ea2a",
+    "git_sha1": "29adff44d9f92536d424cebe106b9b2f54861286",
+    "size": 488
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "01-Logo/DAVYLAB.png",
+    "target": "davylab-brand/assets/personal-v4.1/01-Logo/DAVYLAB.png",
+    "sha256": "fa7f3bc5d32c630521f461804ed9b02afc163a1c7872fe8b967d0623bec47d06",
+    "git_sha1": "afea80f72153aecec1895f923cd98bcf9c101405",
+    "size": 56699
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "01-Logo/DAVYLAB.svg",
+    "target": "davylab-brand/assets/personal-v4.1/01-Logo/DAVYLAB.svg",
+    "sha256": "4f35d99211bc29cb790e540bd1c4d5f11baa0bf66aa246a305ca409ca17803c0",
+    "git_sha1": "818def142ccf54fb9797bbb8d608a4abef947e76",
+    "size": 1329
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "01-Logo/Wordmark-White.png",
+    "target": "davylab-brand/assets/personal-v4.1/01-Logo/Wordmark-White.png",
+    "sha256": "fe0b70dc13edae1fc5c49718d2690870190c23c94f23bb4dc96e25f412b1e59e",
+    "git_sha1": "89751cb5909296e191d13d3689be9244be4842d8",
+    "size": 49066
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "01-Logo/Wordmark-White.svg",
+    "target": "davylab-brand/assets/personal-v4.1/01-Logo/Wordmark-White.svg",
+    "sha256": "40641526249d86c92a95df29e9943f88b0ccdc6f27c30bc30429d8a4438a109e",
+    "git_sha1": "afba26afa3f8fa4241850a5877f7e442d67a7920",
+    "size": 1329
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "02-WeChat/Masthead.png",
+    "target": "davylab-brand/assets/personal-v4.1/02-WeChat/Masthead.png",
+    "sha256": "8723587f5e942d45ff3e3df7d41b5d8c812fd5d30506ef63adec78be6d10ba79",
+    "git_sha1": "785d8cb236c5a518fc062ea2789ed8ffac3525d6",
+    "size": 72436
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "02-WeChat/Masthead.svg",
+    "target": "davylab-brand/assets/personal-v4.1/02-WeChat/Masthead.svg",
+    "sha256": "b1bab9a53cbd1a5a98df7cb8ff232d181a4d8b36b3e55ed7d07dd29029c0d0bd",
+    "git_sha1": "82ebc44466525293cd49f20183a2966d3cae5b3f",
+    "size": 45179
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "02-WeChat/Daily.png",
+    "target": "davylab-brand/assets/personal-v4.1/02-WeChat/Daily.png",
+    "sha256": "88cd2ff7cba1cdd3e12eeecc2c342a7dc22086e7f2b4dcb1289d49a0cf8d50f1",
+    "git_sha1": "65c691efc6fba56345b24620c478e39a3e94b309",
+    "size": 40242
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "02-WeChat/Daily.svg",
+    "target": "davylab-brand/assets/personal-v4.1/02-WeChat/Daily.svg",
+    "sha256": "25c2de751edaee47c22996a48cdcd27cdc3576c5960482b13524f16ff68d3b2b",
+    "git_sha1": "51d7fe63ce63b8da11d26396e058f17cabef113c",
+    "size": 13604
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "02-WeChat/Look.png",
+    "target": "davylab-brand/assets/personal-v4.1/02-WeChat/Look.png",
+    "sha256": "e8b72e39f21e691cd54f91a74d70a0943782beadc4717db959057f8432c417cb",
+    "git_sha1": "02a0b2e1106708a1e5a7dfa8671bd0f21b36d45e",
+    "size": 65785
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "02-WeChat/Look.svg",
+    "target": "davylab-brand/assets/personal-v4.1/02-WeChat/Look.svg",
+    "sha256": "e7e2a290b9bf4e071ccf4bdc923f3c5d10f0701bf31608245ea43f055f69c598",
+    "git_sha1": "49f1fa02f47719eb13f6b3b0df68c23575e6ecb1",
+    "size": 38665
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "02-WeChat/Explain.png",
+    "target": "davylab-brand/assets/personal-v4.1/02-WeChat/Explain.png",
+    "sha256": "74e8a2448442da8830e352c8a2ae6fb85069d2fd07b393eba0f6364af9c6cdf0",
+    "git_sha1": "020984d9a6ef11dcc964619b0d3ba58797034a78",
+    "size": 197478
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "02-WeChat/Explain.svg",
+    "target": "davylab-brand/assets/personal-v4.1/02-WeChat/Explain.svg",
+    "sha256": "08cca525f2fbb788692522cd7a70d7b5b137951f23e6bef775219c353b7872cd",
+    "git_sha1": "62b76f5c6dc144f9041e52d02183e533597979c0",
+    "size": 12531
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "02-WeChat/Build.png",
+    "target": "davylab-brand/assets/personal-v4.1/02-WeChat/Build.png",
+    "sha256": "a8595ff3ac9eea486c6df098c874b397c34688fd1ae52e45e0968a54876f1cba",
+    "git_sha1": "6344a37899dfe63339adf6ebdc926ded76fde450",
+    "size": 51004
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "02-WeChat/Build.svg",
+    "target": "davylab-brand/assets/personal-v4.1/02-WeChat/Build.svg",
+    "sha256": "aa2fcbb78d1cf50fcc1700e7005484f844628f9ef95a86798b73070b5c13f3db",
+    "git_sha1": "8d1f86079074c85c948ed88659820f11753ac3f9",
+    "size": 8314
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "03-Endorsement/By-DAVYLAB.png",
+    "target": "davylab-brand/assets/personal-v4.1/03-Endorsement/By-DAVYLAB.png",
+    "sha256": "3e950d4931042e41bd6ea9d6e49f3ff6c7c3c7f3f660dcf230afb384a5505e0d",
+    "git_sha1": "801eb4b8d03735f4c1887a35e756d8301b12cc73",
+    "size": 19679
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "03-Endorsement/By-DAVYLAB.svg",
+    "target": "davylab-brand/assets/personal-v4.1/03-Endorsement/By-DAVYLAB.svg",
+    "sha256": "fd304f4afa22a74a76bf588ff12b4d727b89afd59287c79b2613da21d2834470",
+    "git_sha1": "bb89c85c3f83f2e943a65236f1f1868a3cd7f35f",
+    "size": 3101
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "03-Endorsement/By-DAVYLAB-White.png",
+    "target": "davylab-brand/assets/personal-v4.1/03-Endorsement/By-DAVYLAB-White.png",
+    "sha256": "9c8ed34d6df73f7c1568d2023987a527d50ce139eb942626e3500ec5dbfd3716",
+    "git_sha1": "58fff6061f5a7253db13cf18c7e9c0e5d5e8c147",
+    "size": 17558
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "03-Endorsement/By-DAVYLAB-White.svg",
+    "target": "davylab-brand/assets/personal-v4.1/03-Endorsement/By-DAVYLAB-White.svg",
+    "sha256": "1c06b4036b57fb1008ddbc862c3eee309677b0e5844b2128935c47b6547e0b2f",
+    "git_sha1": "726cc80a0f27769b12ac1839cb3f265e5aa0e320",
+    "size": 3101
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "04-Launch/Launch.png",
+    "target": "davylab-brand/assets/personal-v4.1/04-Launch/Launch.png",
+    "sha256": "94dd57756c8690309d59984397505e2a67854c9255ce6e8a9fccf091ca07ba03",
+    "git_sha1": "5b9d668b9c53479d3cf35b894a18d21cc1df3048",
+    "size": 85747
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "04-Launch/Launch.svg",
+    "target": "davylab-brand/assets/personal-v4.1/04-Launch/Launch.svg",
+    "sha256": "fcf539d58f1994a28ae93b4a7cb92728d484c692447a07780a4747a26a08c623",
+    "git_sha1": "7ccf594a88cade5432ca6ab48decf9c8068ac1e9",
+    "size": 45017
+  },
+  {
+    "plan": "B",
+    "archive": "DAVYLAB-V4.1.zip",
+    "source": "04-Launch/Launch.txt",
+    "target": "davylab-brand/assets/personal-v4.1/04-Launch/Launch.txt",
+    "sha256": "520e4d0e37cc1b65b5a63a0a409ee97efbed0a10e15fc00346625aec16cbef67",
+    "git_sha1": "0f42e000782899ca73b759b2da0ee60aa0486f1b",
+    "size": 799
+  }
+]

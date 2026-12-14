@@ -9,4 +9,8 @@
 [原版标志 SVG](01-Logo/Mark.svg) · [反白](01-Logo/Mark-White.svg) · [单色](01-Logo/Mark-Mono.svg) · [头像](01-Logo/Avatar.svg) · [字标](01-Logo/DAVYLAB.svg) · [反白字标](01-Logo/Wordmark-White.svg)
 
 ## 原件同步
-本批先推送 6 个原始 Logo SVG，附件 31 个原件的剩余文件须按 [原始清单](ORIGINALS.git-sha1.txt) 同步、验证。原件结构为 00-Guide.txt、DAVYLAB-Studio-V4.1.html、01-Logo、02-WeChat、03-Endorsement、04-Launch；未完整入库前不得宣称全量完成。原始文件保持字节一致，不重新渲染。完整同步后可离线打开 Studio HTML。原始附件的跨领域栏目建议服从用户确认的 A/B 分流。
+B 的 31 个原始文件（14 PNG、14 SVG、2 TXT、1 HTML）与 A 的 15 个原始文件均按 [全量 SHA-256 / Git SHA-1 清单](../AB-ORIGINALS.json) 管理；同步工具在提交前核验全部原件，并在推送后再次核验远程 Git blob。原始附件的跨领域栏目建议服从用户确认的 A/B 分流。
+
+- [附件原始说明](00-Guide.txt) · [离线工作室](DAVYLAB-Studio-V4.1.html)
+- [标志与头像](01-Logo/) · [公众号刊头](02-WeChat/) · [出品署名](03-Endorsement/) · [首发素材](04-Launch/)
+- [B 原件 Git SHA-1 清单](ORIGINALS.git-sha1.txt)
