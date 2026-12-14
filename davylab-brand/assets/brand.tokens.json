@@ -1,86 +1,39 @@
 {
-  "version": "3.0.0",
-  "status": "A/B parallel identity; compatibility colors are A, not universal defaults",
+  "schema": "davylab-brand-tokens/2",
+  "status": "ACTIVE",
+  "governance": "A/B",
   "brand": "DAVYLAB",
   "signature": "By DAVYLAB",
+  "signatures": [
+    "By DAVYLAB",
+    "DAVYLAB 出品"
+  ],
   "tagline_zh": "把想法，做成能用的工具",
-  "tagline_en_proposed": "Understand More. Create Better.",
-  "colors": {
-    "navy": "#0D1321",
-    "gold": "#BFA065",
-    "paper": "#F6F4EE",
-    "ink": "#0D1321",
-    "muted": "#526176",
-    "actionBlue": "#245BFF",
-    "white": "#FFFFFF",
-    "line": "#DCE2EA",
-    "danger": "#B42318",
-    "success": "#15734C",
-    "warning": "#9A5300",
-    "signal": "#D83A2E",
-    "obsidian": "#0D1321",
-    "archival": "#F6F4EE",
-    "brass": "#BFA065",
-    "deepBrass": "#987C46",
-    "vermilion": "#D83A2E"
+  "identity_description": "融合 AI、视觉设计与独立开发的个人创作品牌。理性洞察世界，以设计呈现知识。把想法，做成能用的工具。",
+  "positioning": "看懂世界，创造可能。",
+  "source": "../../BRAND-CURRENT.json",
+  "ui_modes": [
+    "independent",
+    "standard"
+  ],
+  "standard_palette_optional": true,
+  "product_name_prefix_allowed_by_default": false,
+  "endorsement": {
+    "hierarchy": "secondary",
+    "logo_required": false,
+    "suggested_font_ratio": [
+      0.25,
+      0.4
+    ]
   },
-  "products_proposed": {
-    "INKORA": {
-      "accent": "#9B692B",
-      "surface": "#FAF9F6"
-    },
-    "KNOWA": {
-      "accent": "#2857C5",
-      "surface": "#F7F8FA"
-    },
-    "Information Hub": {
-      "accent": "#2464B4",
-      "surface": "#F7F8FA"
-    },
-    "Radar Daily": {
-      "accent": "#2857C5",
-      "surface": "#F7F8FA"
-    },
-    "WorldToon": {
-      "accent": "#BE5732",
-      "surface": "#FFF8F4"
-    },
-    "DesignOS": {
-      "accent": "#6549BA",
-      "surface": "#F7F8FA"
-    },
-    "Vibe Studio": {
-      "accent": "#8056C5",
-      "surface": "#F7F8FA"
-    },
-    "ProjectOS": {
-      "accent": "#355B87",
-      "surface": "#F7F8FA"
-    },
-    "Orbit": {
-      "accent": "#2857C5",
-      "surface": "#F7F8FA"
-    },
-    "Key Pocket": {
-      "accent": "#405B94",
-      "surface": "#F7F8FA"
-    },
-    "IntentGuard": {
-      "accent": "#405B94",
-      "surface": "#F7F8FA"
-    },
-    "Academy": {
-      "accent": "#305AC3",
-      "surface": "#F7F8FA"
-    },
-    "CostQuest": {
-      "accent": "#A75D18",
-      "surface": "#F7F8FA"
-    },
-    "Link-R World": {
-      "accent": "#2869B0",
-      "surface": "#F6F9FF"
-    }
+  "social": {
+    "default_ratio": "3:4",
+    "default_px": [
+      1080,
+      1440
+    ],
+    "safe_margin_ratio": 0.05,
+    "signature_font_px_min_at_1080": 28
   },
   "spacing_px": [
     4,
@@ -98,99 +51,6 @@
     16,
     24
   ],
-  "font_stack": "Inter, system-ui, -apple-system, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
-  "social": {
-    "default_ratio": "3:4",
-    "default_px": [
-      1080,
-      1440
-    ],
-    "safe_margin_ratio": 0.05,
-    "signature_font_px_min_at_1080": 28
-  },
-  "logo": {
-    "clear_space": "at least 1/4 mark height outside visible artwork",
-    "wordmark_min_css_width": 120,
-    "mark_min_css_width": 24,
-    "favicon_px": 32
-  },
-  "signatures": [
-    "By DAVYLAB",
-    "DAVYLAB 出品"
-  ],
-  "ui_modes": [
-    "independent",
-    "standard"
-  ],
-  "standard_palette_optional": true,
-  "product_name_prefix_allowed_by_default": false,
-  "endorsement": {
-    "hierarchy": "secondary",
-    "logo_required": false,
-    "suggested_font_ratio": [
-      0.25,
-      0.4
-    ]
-  },
-  "positioning": "看懂世界，创造可能。",
-  "motion_ms": [
-    800,
-    400,
-    1400
-  ],
-  "identity_revision": "A/B",
-  "identity_description": "融合 AI、视觉设计与独立开发的个人创作品牌。理性洞察世界，以设计呈现知识。把想法，做成能用的工具。",
-  "legacy_colors": {
-    "navy": "#0B1426",
-    "gold": "#C9A465",
-    "paper": "#F5F7FA",
-    "ink": "#14171D",
-    "muted": "#526176",
-    "actionBlue": "#245BFF",
-    "white": "#FFFFFF",
-    "line": "#DCE2EA",
-    "danger": "#B42318",
-    "success": "#15734C",
-    "warning": "#9A5300",
-    "signal": "#FF593D"
-  },
-  "typography": {
-    "wordmark": {
-      "family": "Cinzel",
-      "weight": 700,
-      "letter_spacing_em": [
-        0.1,
-        0.12
-      ]
-    },
-    "editorial_zh": {
-      "family": [
-        "Noto Serif CJK SC",
-        "Source Han Serif SC",
-        "Songti SC"
-      ],
-      "weight": 700
-    },
-    "metadata": {
-      "family": "Inter",
-      "weight": 600,
-      "uppercase": true,
-      "letter_spacing_em": [
-        0.12,
-        0.15
-      ]
-    }
-  },
-  "master_assets": {
-    "root": "archival-v3",
-    "svg": "archival-v3/svg",
-    "png_expected": "archival-v3/png",
-    "png_status": "seven original PNG files SHA-256 checked; see PNG-SHA256SUMS.txt",
-    "logo_light": "archival-v3/svg/davylab-portal-d-light.svg",
-    "logo_dark": "archival-v3/svg/davylab-portal-d-dark.svg",
-    "masthead": "archival-v3/svg/davylab-editorial-masthead-v3.svg",
-    "compatibility_plan": "A"
-  },
   "plans": {
     "A": {
       "version": "3.0",
@@ -208,6 +68,42 @@
         "brass": "#BFA065",
         "deepBrass": "#987C46",
         "signal": "#D83A2E"
+      },
+      "status": "ACTIVE",
+      "typography": {
+        "wordmark": {
+          "family": "Cinzel",
+          "weight": 700,
+          "letter_spacing_em": [
+            0.1,
+            0.12
+          ]
+        },
+        "editorial_zh": {
+          "family": [
+            "Noto Serif CJK SC",
+            "Source Han Serif SC",
+            "Songti SC"
+          ],
+          "weight": 700
+        },
+        "metadata": {
+          "family": "Inter",
+          "weight": 600,
+          "uppercase": true,
+          "letter_spacing_em": [
+            0.12,
+            0.15
+          ]
+        }
+      },
+      "assets": {
+        "logo_light": "archival-v3/svg/davylab-portal-d-light.svg",
+        "logo_dark": "archival-v3/svg/davylab-portal-d-dark.svg",
+        "masthead": "archival-v3/png/davylab-editorial-masthead-v3.png",
+        "avatar": "archival-v3/png/davylab-avatar-obsidian-1024.png",
+        "endorsement_light": "archival-v3/png/davylab-stamp-light.png",
+        "endorsement_dark": "archival-v3/png/davylab-stamp-dark.png"
       }
     },
     "B": {
@@ -230,6 +126,26 @@
         "ultramarine": "#3058DA",
         "sunlight": "#FFBC36",
         "paleBlue": "#DEE8FF"
+      },
+      "status": "ACTIVE",
+      "typography": {
+        "wordmark": "supplied outlined vector",
+        "editorial_zh": [
+          "Source Han Serif SC",
+          "Noto Serif SC"
+        ],
+        "body": [
+          "Source Han Sans SC",
+          "Noto Sans SC"
+        ]
+      },
+      "assets": {
+        "logo_light": "personal-v4.1/01-Logo/Mark.svg",
+        "logo_dark": "personal-v4.1/01-Logo/Mark-White.svg",
+        "masthead": "personal-v4.1/02-WeChat/Masthead.png",
+        "avatar": "personal-v4.1/01-Logo/Avatar.png",
+        "endorsement_light": "personal-v4.1/03-Endorsement/By-DAVYLAB.png",
+        "endorsement_dark": "personal-v4.1/03-Endorsement/By-DAVYLAB-White.png"
       }
     }
   }

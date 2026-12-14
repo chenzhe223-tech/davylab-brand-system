@@ -1,0 +1,63 @@
+{
+  "schema": "davylab-brand-current/1",
+  "effective": "2026-12-14",
+  "status": "ACTIVE",
+  "brand": "DAVYLAB",
+  "governance": "A/B",
+  "source_branch": "main",
+  "authoritative_protocol": "platforms/GLOBAL-INSTRUCTIONS.md",
+  "routing": "davylab-brand/references/BRAND-ROUTING.md",
+  "skill": "davylab-brand/SKILL.md",
+  "handbook": "davylab-brand/references/BRAND-STANDARD.md",
+  "tokens": "davylab-brand/assets/brand.tokens.json",
+  "css": "davylab-brand/assets/brand.css",
+  "integrity_manifest": "davylab-brand/assets/AB-ORIGINALS.json",
+  "plans": {
+    "A": {
+      "asset_version": "3.0",
+      "status": "ACTIVE",
+      "root": "davylab-brand/assets/archival-v3",
+      "guide": "davylab-brand/assets/archival-v3/README.md",
+      "original_spec": "davylab-brand/assets/archival-v3/BRAND-V3-TOKENS.md",
+      "scope": "AI 探索、学习、创造、实践、工作流、个人应用开发及开源工具",
+      "original_files": 15
+    },
+    "B": {
+      "asset_version": "4.1",
+      "status": "ACTIVE",
+      "root": "davylab-brand/assets/personal-v4.1",
+      "guide": "davylab-brand/assets/personal-v4.1/README.md",
+      "original_spec": "davylab-brand/assets/personal-v4.1/00-Guide.txt",
+      "scope": "全球金融、实时资讯、新闻观察、贸易、商业趋势、世间百态、通识科普、旅行、公开个人感想及手记",
+      "original_files": 31
+    }
+  },
+  "read_policy": {
+    "history": "DENY unless owner explicitly requests historical audit",
+    "archive": "DENY for production and AI brand loading",
+    "cache": "Replace obsolete local copies; load only selected plan",
+    "precedence": "Owner explicit instruction > current global protocol and routing > selected plan original visual specification; original examples cannot override routing",
+    "asset_allowlist": [
+      "davylab-brand/assets/archival-v3/",
+      "davylab-brand/assets/personal-v4.1/"
+    ],
+    "non_normative": [
+      "registry/products.json",
+      "QA-RESULTS.md"
+    ],
+    "other_active_docs": [
+      "README.md",
+      "AGENTS.md",
+      "platforms/README.md",
+      "platforms/AGENTS.md",
+      "platforms/CHATGPT-INSTRUCTIONS.txt",
+      "platforms/GEMINI.md",
+      "platforms/GEMINI-INSTRUCTIONS.txt",
+      "connect/NEW-APP.md",
+      "connect/EXISTING-APP.md",
+      "davylab-brand/references/NEW-APP.md",
+      "davylab-brand/references/EXISTING-APP.md",
+      "davylab-brand/references/QA.md"
+    ]
+  }
+}

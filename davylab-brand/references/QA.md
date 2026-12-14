@@ -7,3 +7,4 @@
 - 与 IntentGuard 合并检查，不额外重复或强制联网，不降低效率。
 
 - 检查 A/B 路由、同一系列一致性、原件哈希；按 AB-ORIGINALS.json 核验 46 个原件，缺资产用文字署名，不能标记已完成。
+- 仅依据 BRAND-CURRENT.json 及当前 A/B 原件检查；禁止加载归档版本、旧缓存或历史素材。仓库维护可选运行 node brandguard/verify-current.mjs 核验源清单和 46 个原件，不给正常创作增加额外运行门槛。

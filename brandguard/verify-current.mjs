@@ -1,0 +1,23 @@
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { resolve, join } from 'node:path';
+import { createHash } from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+const root=fileURLToPath(new URL('../',import.meta.url));
+const read=p=>readFileSync(resolve(root,p));
+const json=p=>JSON.parse(read(p).toString('utf8'));
+const fail=m=>{throw new Error(m)};
+const index=json('BRAND-CURRENT.json');
+if(index.status!=='ACTIVE'||index.source_branch!=='main'||Object.keys(index.plans).sort().join(',')!=='A,B')fail('Invalid active source index');
+const manifest=json(index.integrity_manifest);
+if(manifest.length!==46||new Set(manifest.map(x=>x.target)).size!==46||manifest.filter(x=>x.plan==='A').length!==15||manifest.filter(x=>x.plan==='B').length!==31)fail('Invalid original count');
+for(const x of manifest){const plan=index.plans[x.plan];if(!plan||!x.target.startsWith(plan.root+'/')||x.target.split('/').includes('..'))fail('Invalid original path');const bytes=read(x.target);const sha256=createHash('sha256').update(bytes).digest('hex');const blob=createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex');if(bytes.length!==x.size||sha256!==x.sha256||blob!==x.git_sha1)fail('Original changed: '+x.target);}
+const protocol=read(index.authoritative_protocol);
+for(const p of ['platforms/AGENTS.md','platforms/CHATGPT-INSTRUCTIONS.txt','platforms/GEMINI.md','platforms/GEMINI-INSTRUCTIONS.txt'])if(!read(p).equals(protocol))fail('Instruction drift: '+p);
+const activeAssets=new Set(['AB-ORIGINALS.json','brand.css','brand.tokens.json','archival-v3','personal-v4.1']);
+for(const name of readdirSync(join(root,'davylab-brand/assets')))if(!activeAssets.has(name))fail('Unapproved asset at root: '+name);
+for(const p of ['logo-preview.png','samples','motion'])if(existsSync(resolve(root,p)))fail('Retired path present: '+p);
+const tokens=json(index.tokens);
+if(tokens.legacy_colors||tokens.products_proposed||tokens.colors||tokens.master_assets||Object.keys(tokens.plans).sort().join(',')!=='A,B')fail('Ambiguous or obsolete token fields');
+for(const plan of Object.values(tokens.plans))for(const p of Object.values(plan.assets))if(!existsSync(join(root,'davylab-brand/assets',p)))fail('Missing token asset '+p);
+for(const p of [index.authoritative_protocol,index.routing,index.skill,index.handbook,index.tokens,index.css,...index.read_policy.other_active_docs])if(!existsSync(resolve(root,p)))fail('Missing active file '+p);
+console.log('PASS: A/B current sources, 46/46 originals, platform parity, retired paths absent. Local worktree only.');
