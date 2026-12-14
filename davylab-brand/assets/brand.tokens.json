@@ -185,7 +185,7 @@
     "root": "archival-v3",
     "svg": "archival-v3/svg",
     "png_expected": "archival-v3/png",
-    "png_status": "pending binary synchronization; check actual files",
+    "png_status": "seven original PNG files SHA-256 checked; see PNG-SHA256SUMS.txt",
     "logo_light": "archival-v3/svg/davylab-portal-d-light.svg",
     "logo_dark": "archival-v3/svg/davylab-portal-d-dark.svg",
     "masthead": "archival-v3/svg/davylab-editorial-masthead-v3.svg"

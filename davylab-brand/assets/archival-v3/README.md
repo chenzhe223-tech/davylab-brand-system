@@ -18,7 +18,7 @@
 - [门窗 D 浅底](svg/davylab-portal-d-light.svg) / [深底](svg/davylab-portal-d-dark.svg)，透明。
 - [曜石头像](svg/davylab-avatar-obsidian.svg) / [藏书头像](svg/davylab-avatar-archival.svg) 1024×1024。
 - [浅底印章](svg/davylab-stamp-light.svg) / [深底印章](svg/davylab-stamp-dark.svg) 1200×520。印章原版固定 VOL.26；不得误作真实刊期编号。
-- 原附件七个 PNG 已检查尺寸及解码；PNG 二进制须另行同步至 png/，远程可用性以实际文件为准。[预期原件 SHA-256](PNG-SHA256SUMS.txt)。
+- 原附件七个 PNG 已检查尺寸及解码；原始 PNG 已按 SHA-256 核验并同步至 png/。[预期原件 SHA-256](PNG-SHA256SUMS.txt)。
 - SVG 文字依赖本机字体；优先使用附件 PNG 进行生产级固定渲染，不自行重新绘制。
 
 ## Web/App 次级背书
